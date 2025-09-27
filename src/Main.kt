@@ -56,7 +56,7 @@ fun registerStudent() {
 
     val student = Student(id, name, email, major)
     students.add(student)
-    println("Student registered successfully: $id,$name ")
+    println(" ✅ Student registered successfully: ${student.id} | ${student.name} | ${student.email ?: "No email" } | ${student.major}")
 }
 
 fun createCourse() {
@@ -95,7 +95,7 @@ fun enrollStudentInCourse() {
         println("Student ${student.name} is already enrolled in ${course.courseName}.")
     } else {
         enrollments.add(Enrollment(studentId, courseId))
-        println("✅ Student ${student.name} enrolled in ${course.courseName}.")
+        println("✅ Student ${student.name}  enrolled in  ${course.courseName}.")
     }
 
 }
@@ -119,7 +119,7 @@ fun viewCourseStudents() {
     }else{
         println("Students enrolled in ${course?.courseName}:")
         enrollStudent.forEach { student ->
-            println(" ${student.id} ${student.name} ${student.email ?:"No email"} ${student.major}")
+            println(" ${student.id} | ${student.name} | ${student.email ?:"No email"} | ${student.major}")
         }
     }
 }
